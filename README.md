@@ -17,7 +17,7 @@ I enjoy turning ideas into functional applications, solving technical problems, 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="500px" valign="top">
 
 ### Programming Languages
 
@@ -43,7 +43,7 @@ I enjoy turning ideas into functional applications, solving technical problems, 
 - Entity Framework Core
 
 </td> 
-<td width="50%" valign="top">
+<td width="500px" valign="top">
 
 ### Mobile Development
 
