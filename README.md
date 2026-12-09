@@ -15,44 +15,17 @@ I enjoy developing web and mobile applications, working with databases, solving 
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
++ **Programming Languages**
 
++ **Frontend Development**
 
++ **Backend Development**
 
++ **Mobile Development**
 
-\
++ **Databases**
 
-
-**Frontend Development**
-
-
-
-\
-
-
-**Backend Development**
-
-
-
-\
-
-
-**Mobile Development**
-
-
-
-**Databases**
-
-
-
-\
-
-
-**Tools & Platforms**
-
-
-\
-
++ **Tools & Platforms**
 
 ---
 
