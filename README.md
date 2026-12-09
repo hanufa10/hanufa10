@@ -1,31 +1,56 @@
 # Hi, I'm Hanan Fatih 👋
 
-### Information Systems Trainee | Software Developer
+### Software Developer | Web & Mobile Application Development
 
-I am a Computer Science graduate with an interest in building practical software solutions and understanding how technology supports business operations.
+I'm a Computer Science graduate passionate about designing, developing, and building practical software solutions.
 
-I enjoy developing web and mobile applications, working with databases, solving technical problems, and continuously improving my software engineering skills.
+I enjoy turning ideas into functional applications, solving technical problems, working with databases, and continuously exploring new technologies.
 
 - 🎓 BSc in Computer Science — Addis Ababa University
-- 💻 Interested in Software Development and Information Systems
-- 🌱 Continuously learning and building practical projects
-- 🤝 Open to collaboration and meaningful development projects
+- 💻 Interested in Full-Stack and Mobile Application Development
+- 🌱 Always learning, experimenting, and building.
+- 🚀 Focused on creating practical and user-friendly software solutions.
+- 🤝 Open to collaboration and development opportunities.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies & Tools
 
-+ **Programming Languages**
+### Programming Languages
+- Java
+- C#
+- JavaScript
+- PHP
+- SQL
 
-+ **Frontend Development**
+### Frontend Development
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
-+ **Backend Development**
+### Backend Development
+- Spring Boot
+- ASP.NET Core
+- Node.js
+- Express.js
+- Entity Framework Core
 
-+ **Mobile Development**
+### Mobile Development
+- React Native
+- Flutter
 
-+ **Databases**
+### Databases
+- PostgreSQL
+- MySQL
+- SQL Server
+- MongoDB
 
-+ **Tools & Platforms**
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- Postman
 
 ---
 
@@ -35,47 +60,53 @@ I enjoy developing web and mobile applications, working with databases, solving 
 
 **B2B Bespoke Corporate Gifting Platform**
 
-A web platform designed to showcase curated corporate gift collections and support customized gifting experiences.
+A web application designed to showcase curated corporate gift collections and support customized corporate gifting experiences.
 
-- React, Vite and Tailwind CSS
-- Node.js and Express
+**Tech Stack:**
+- React, Vite, Tailwind CSS
+- Node.js, Express.js
 - PostgreSQL
 - Cloudinary
 
-🔗 [Source Code](https://github.com/hanufa10/gifting-platform) | [Live Demo](https://gifting-platform-psi.vercel.app/)
+🔗 [GitHub Repository](https://github.com/hanufa10/gifting-platform) | [Live Demo](https://gifting-platform-psi.vercel.app/)
 
 ### 2. Help Desk / ITSM System
 
-**Team Development Project**
+**Team Software Development Project**
 
-An IT service management system designed to organize support requests, incident management, ticket tracking, worklogs, and role-based access control.
+An IT service management application designed to streamline support requests, incident management, ticket tracking, worklogs, and role-based access control.
 
+**Tech Stack:**
 - React
-- Node.js and Express
+- Node.js, Express.js
 - PostgreSQL
 
 ### 3. More Projects
 
-Explore my repositories for additional web, mobile, and software development projects.
+Explore my repositories for more software development projects, experiments, and applications.
 
-🔗 [View All Repositories](https://github.com/hanufa10?tab=repositories)
+🔗 [Explore My Repositories](https://github.com/hanufa10?tab=repositories)
 
 ---
 
 ## 🏆 GitHub Achievements
 
-- 🦈 Pull Shark
+🦈 Pull Shark
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
 - **GitHub:** [@hanufa10](https://github.com/hanufa10)
 - **LinkedIn:** [Hanan Fatih](https://linkedin.com/in/hanan-fatih-haji/)
-- **Email:** [hananfatih012@gmail.com](mailto\:hananfatih012@gmail.com)
+- **Email:** [hananfatih012@gmail.com](mailto:hananfatih012@gmail.com)
 
 ---
 
-<p align="center">
-&#x20; <i>Building, learning, and improving — one commit at a time. 🚀</i>
-</p>
+<div align="center">
+
+### Building. Learning. Creating.
+
+*Turning ideas into software, one commit at a time.* 💻
+
+</div>
