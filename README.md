@@ -13,10 +13,14 @@ I enjoy turning ideas into functional applications, solving technical problems, 
 - 🤝 Open to collaboration and development opportunities.
 
 ---
-
 ## 🛠️ Technologies & Tools
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Programming Languages
+
 - Java
 - C#
 - JavaScript
@@ -24,33 +28,46 @@ I enjoy turning ideas into functional applications, solving technical problems, 
 - SQL
 
 ### Frontend Development
+
 - React.js
 - HTML5
 - CSS3
 - JavaScript
 
 ### Backend Development
+
 - Spring Boot
 - ASP.NET Core
 - Node.js
 - Express.js
 - Entity Framework Core
 
+</td> 
+<td width="50%" valign="top">
+
 ### Mobile Development
+
 - React Native
 - Flutter
 
 ### Databases
+
 - PostgreSQL
 - MySQL
 - SQL Server
 - MongoDB
 
 ### Development Tools
+
 - Visual Studio Code
 - Git
 - GitHub
 - Postman
+
+</td>
+</tr>
+</table>
+
 
 ---
 
