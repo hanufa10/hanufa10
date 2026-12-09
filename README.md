@@ -62,19 +62,6 @@ Explore my repositories for additional web, mobile, and software development pro
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=hanufa10&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanufa10&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=hanufa10&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
----
-
 ## 🏆 GitHub Achievements
 
 - 🦈 Pull Shark
